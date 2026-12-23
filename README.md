@@ -6,6 +6,12 @@ An Obsidian theme inspired by Apple Notes, with compact typography, yellow accen
 
 Tested on macOS with Obsidian 1.15.1 in reading view and live preview. Obsidian's Markdown tables and callouts do not have identical Apple Notes equivalents; the note callout uses a Notes-inspired style.
 
+## Community listing
+
+[Notes Inspired in the Obsidian community directory](https://community.obsidian.md/themes/notes-inspired)
+
+If the theme does not appear in Obsidian's theme browser yet, use manual installation below.
+
 ## Manual installation
 
 Create a `Notes Inspired` folder in your vault's `.obsidian/themes` folder, copy `manifest.json` and `theme.css` into it, and select the theme in Settings → Appearance.
