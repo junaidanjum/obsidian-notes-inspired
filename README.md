@@ -10,6 +10,8 @@ Tested on macOS with Obsidian 1.15.1 in reading view and live preview. Obsidian'
 
 [Notes Inspired in the Obsidian community directory](https://community.obsidian.md/themes/notes-inspired)
 
+On the listing, click **Add to Obsidian**.
+
 If the theme does not appear in Obsidian's theme browser yet, use manual installation below.
 
 ## Manual installation
