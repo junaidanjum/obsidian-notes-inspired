@@ -2,7 +2,9 @@
 
 An Obsidian theme inspired by Apple Notes, with compact typography, yellow accents, round checkboxes, flat tags, and note-link icons. It supports light and dark modes.
 
-![Notes Inspired screenshot](screenshot.png)
+![Notes Inspired theme demo](screenshot.png)
+
+![Notes Inspired extended styles](screenshot-2.png)
 
 Tested on macOS with Obsidian 1.15.1 in reading view and live preview. Obsidian's Markdown tables and callouts do not have identical Apple Notes equivalents; the note callout uses a Notes-inspired style.
 
