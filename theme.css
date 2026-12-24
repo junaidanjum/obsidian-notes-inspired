@@ -5,8 +5,8 @@ body {
   --font-text:
     -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif !important;
   --font-monospace: ui-monospace, "SF Mono", Menlo, monospace;
-  --font-text-size: 15px;
-  --line-height-normal: 1.45;
+  --font-text-size: 15.5px !important;
+  --line-height-normal: 1.35;
   --file-line-width: 100%;
   --file-margins: 20px 24px;
   --h1-size: 1.45em;
@@ -21,8 +21,9 @@ body {
   --h4-weight: 600;
   --h5-weight: 600;
   --h6-weight: 600;
-  --heading-spacing: 1.15em;
-  --p-spacing: 0.65em;
+  --heading-spacing: 0.75em;
+  --p-spacing: 0.4em;
+  --inline-title-margin-bottom: 0.4em;
   --radius-s: 5px;
   --radius-m: 7px;
   --radius-l: 10px;
@@ -155,7 +156,6 @@ body {
   font-size: 1.45em;
   font-weight: 700;
   line-height: 1.25;
-  margin-bottom: 0.6em;
   color: var(--text-normal);
 }
 .markdown-source-view.mod-cm6.is-readable-line-width .cm-content,
@@ -214,7 +214,6 @@ input[type="search"] {
 
 /* Match the Apple Notes comparison sample. */
 body {
-  --line-height-normal: 1.2;
   --checkbox-size: 18px;
   --checklist-done-decoration: none;
   --checklist-done-color: var(--text-normal);
@@ -263,21 +262,6 @@ body {
 .markdown-preview-view .el-ol {
   padding-inline-start: 3px;
 }
-/* Keep heading-adjacent blank lines compact but navigable. */
-.markdown-source-view.is-live-preview
-  .cm-line:not(.cm-active):has(> br:only-child):has(+ .HyperMD-header),
-.markdown-source-view.is-live-preview
-  .HyperMD-header
-  + .cm-line:not(.cm-active):has(> br:only-child) {
-  height: 0.8em;
-  min-height: 0.8em;
-  line-height: 0.8em;
-  overflow: hidden;
-}
-/* Refine the light palette and typography. */
-body {
-  --font-text-size: 15.5px !important;
-}
 /* Notes-like file navigator: folder icons, readable labels, and selected note. */
 .theme-light .nav-folder-title,
 .theme-light .nav-file-title {
@@ -302,19 +286,6 @@ body {
   vertical-align: -3px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fac454' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 6.5V5a1 1 0 0 1 1-1h5l2 2h9a1 1 0 0 1 1 1v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/%3E%3Cpath d='M3 8h18'/%3E%3C/svg%3E")
     center / contain no-repeat;
-}
-body {
-  --heading-spacing: 0;
-  --p-spacing: 0;
-}
-.inline-title {
-  margin-bottom: 0;
-}
-.markdown-rendered h2 {
-  margin-block-start: 0;
-}
-.markdown-preview-view .el-h2 {
-  padding-top: 0;
 }
 .markdown-preview-view .el-table {
   padding-block: 5px 6px;
