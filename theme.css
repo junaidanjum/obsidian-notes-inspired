@@ -254,6 +254,16 @@ body {
 .theme-light .markdown-rendered li::marker {
   color: var(--text-normal);
 }
+/* Match reading-view spacing in Live Preview without padding every line. */
+.markdown-source-view.is-live-preview {
+  --p-spacing-empty: var(--p-spacing);
+}
+.markdown-source-view.is-live-preview
+  .cm-line:not(:has(> br:only-child))
+  + .cm-line.HyperMD-header {
+  padding-top: var(--heading-spacing);
+}
+
 /* Align rendered lists with live preview. */
 body {
   --list-spacing: 2px;
